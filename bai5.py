@@ -26,7 +26,7 @@ student_records = [
 ]
 
 
-def display_statements(records):"isplay_statements" → "display_statements"
+def display_statements(records):
     if not records:
         print("Danh sách trống")
         return
